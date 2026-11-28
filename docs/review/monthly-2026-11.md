@@ -1530,3 +1530,13 @@ No event, assessment, source or score was changed by this card. `pnpm validate`:
 | `.claude/run-briefs/author-items-5.md` | every author item of the T-H report lines, numbered by card, with B-id and default (outside git) | B-2228 (6) |
 
 No event, assessment, source or score was changed by this card. `pnpm validate`: 0 errors.
+
+### T-H-FINAL: final hygiene (2026-11-28; docs/10 B-2230)
+
+| Item | Result | B-id |
+|---|---|---|
+| `data/phase1` (`0bbd3f6`) | lint, typecheck, test, validate (0 errors, 1,226 warnings), `build:data:check` (identical, 1,946 files, 160,517,992 bytes), `build` pass | B-2230 (1) |
+| `main` (`ff890b9`) | same six pass (194 warnings; 79,164,356 bytes) | B-2230 (1) |
+| PR #11 description | replaced: 1,515 reviewed and 1 draft event, 148 files, 330 leads (306 open), 2,439 sources, preview bands 4 / 24 / 38 / 99 / 28, 193-row table | B-2230 (2) |
+| Worktrees | GAI and GAI-ag only | B-2230 (4) |
+| Secrets | no `.env` ever added, `.env` ignored, token-shape search of 400 commits empty; `-S` search of the values not run (rules forbid opening `.env`) | B-2230 (5) |
