@@ -1515,3 +1515,18 @@ Full evidence in `docs/review/launch-readiness.md` §6.
 | Author's commands and review prompt | `docs/review/launch-commands-2026-11.md` | steps 1 to 6 with checks; one-paste review prompt using the sample | B-2226 |
 
 No event, assessment, source or score was changed by this card. `pnpm validate`: 0 errors.
+
+
+### T-H-CHECKUP: CHECKUP.md after the launch-plan run (2026-11-28; docs/10 B-2228, B-2229)
+
+| Section of `CHECKUP.md` | Change | B-id |
+|---|---|---|
+| §0 "Your review, in order" (new) | twelve steps for the author, each with its file, command or URL; commands in `docs/review/launch-commands-2026-11.md`; windows of Discussions #20 and #21 close on 2026-12-12 | B-2228 (2) |
+| §1 | recomputed on `data/phase1` at `a340c64`: 1,516 hand events (1,515 reviewed, 1 draft, 0 published); 0 hand entries unchecked; 306 open leads; 2,439 sources; validate 0 errors, 1,226 warnings; preview bands 4/24/38/99/28, `counts.unchecked` 0 | B-2228 (3) |
+| §2h (new) | 31 defaults of the run with effect and reversal, the band-change row (CHE, LIE, NZL, POL, QAT, SWE Acting → Confronting from the FTS refresh), four readings with no earlier default | B-2228 (4) |
+| §2a–§2g, §3–§6 | "Update (T-H-…)" notes on the rows the run settled or moved; PR #16 and #17 marked done | B-2228 (5) |
+| §7 | rewritten as the gaps of 2026-11-28, with the list of what the run closed | B-2228 (5), B-2229 (3) |
+| Route | PR #24 into `main`, merge commit after green CI, then `main` merged into `data/phase1` | B-2228 (1) |
+| `.claude/run-briefs/author-items-5.md` | every author item of the T-H report lines, numbered by card, with B-id and default (outside git) | B-2228 (6) |
+
+No event, assessment, source or score was changed by this card. `pnpm validate`: 0 errors.
